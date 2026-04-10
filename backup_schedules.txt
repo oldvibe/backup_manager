@@ -1,2 +1,0 @@
-test_dir;14:02;test_del
-test_dir;12:34;test_logger
